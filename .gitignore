@@ -1,0 +1,14 @@
+# Arquivos de build (Java / Maven / NetBeans)
+target/
+out/
+*.class
+*.jar
+*.war
+*.ear
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+
+# Documentos locais
+*.pdf
